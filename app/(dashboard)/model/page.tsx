@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Header } from "@/components/layout/Header";
 import { formatCurrency, FINANCIAL_MODEL_LABELS } from "@/lib/utils";
 import { TrendingUp, PiggyBank, Target, Package } from "lucide-react";
@@ -21,7 +21,7 @@ export default function ModelPage() {
 
   const income = user.monthlyIncome;
 
-  const models: Record<string, JSX.Element> = {
+  const models: Record<string, React.ReactNode> = {
     FIFTY_THIRTY_TWENTY: (
       <div className="space-y-3">
         <p className="text-sm text-[var(--text-secondary)] mb-4">Your income is automatically split across three buckets:</p>
@@ -80,7 +80,7 @@ export default function ModelPage() {
     ),
   };
 
-  const icons: Record<string, JSX.Element> = {
+  const icons: Record<string, React.ReactNode> = {
     FIFTY_THIRTY_TWENTY: <TrendingUp size={20} className="text-black" />,
     PAY_YOURSELF_FIRST:  <PiggyBank size={20} className="text-black" />,
     ZERO_BASED:          <Target size={20} className="text-black" />,
