@@ -1,6 +1,14 @@
-import { FinancialModel, TransactionType } from "@prisma/client";
+export enum FinancialModel {
+  FIFTY_THIRTY_TWENTY = "FIFTY_THIRTY_TWENTY",
+  PAY_YOURSELF_FIRST = "PAY_YOURSELF_FIRST",
+  ZERO_BASED = "ZERO_BASED",
+  ENVELOPE = "ENVELOPE"
+}
 
-export type { FinancialModel, TransactionType };
+export enum TransactionType {
+  INCOME = "INCOME",
+  EXPENSE = "EXPENSE"
+}
 
 export interface TransactionWithCategory {
   id: string;
